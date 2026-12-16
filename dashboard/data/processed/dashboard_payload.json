@@ -1428,7 +1428,7 @@
     "asof_date": "2026-12-16",
     "builder": "github-actions refresh-payload.yml (python -m ai_economics_cockpit all --online)",
     "cockpit": "ai-economics-cockpit",
-    "generatedAt": "2026-12-16T02:38:56Z",
+    "generatedAt": "2026-12-16T17:34:52Z",
     "note": "Manual/sample observations remain labelled via warnings + data_quality; only the build stamp and network-backed sources refresh automatically.",
     "online_sources": [
       "official_pricing",
